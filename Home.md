@@ -1,1 +1,2 @@
-Welcome to the memanah-rajawali wiki!
+Wiki berisi HOME ini belum ditulis.
+
