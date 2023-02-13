@@ -1,3 +1,8 @@
+Melalui halaman ini Anda bisa langsung [membaca Bab 1](https://github.com/fxadilima/memanah-rajawali/blob/main/Book1/Bab%201.md) dari
+Novel ini, atau [Pendahuluan](https://github.com/fxadilima/memanah-rajawali/blob/main/Book1/intro.md).
+Saya masih berusaha mencari format yang lebih sesuai untuk dibaca langsung dari dalam GitHub, tetapi untuk sementara fokus utama saya
+adalah konten itu sendiri, yang masih jauh dari selesai diterjemahkan (sebetulnya, _disadur_).
+
 ## Menyajikan Konten
 
 Dalam _repository_ yang menjadi konten utama dari Wiki ini sendiri, yang tersedia adalah sebuah
