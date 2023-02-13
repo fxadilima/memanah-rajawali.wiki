@@ -100,7 +100,8 @@ _Double click_ icon aplikasi tersebut untuk menjalankannya, dan dari window utam
 menu bernama 'Chapters'. Pilih 'Load...', lalu masukkan input berupa nomor **Bab** yang diinginkan (antara 1 — 40).
 Sampai saya menulis artikel ini, terjemahan baru sampai di Bab 12, tetapi semua nomor lain akan tetap menampilkan
 isi _markdown_ dengan hanya berisi _tautan_ video yang terkait adegan seperti yang diilustrasikan oleh gambar
-ilustrasi cerita aslinya.
+ilustrasi cerita aslinya. Uraian selengkapnya mengenai [cara ini](https://github.com/fxadilima/memanah-rajawali/wiki/Memanfaatkan-NW.js)
+bisa dibaca dari Wiki saya.
 
 Pilihan terakhir, kalau semua yang di atas tidak bisa dijalankan, adalah membaca secara langsung file berekstensi
 <code>.md</code> tersebut dari dalam editor teks biasa, dalam hal ini setidaknya gunakan 'VS Code' atau 'ViM',
