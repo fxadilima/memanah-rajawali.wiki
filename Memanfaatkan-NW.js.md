@@ -1,4 +1,4 @@
-# Menampilkan Cerita Dengan Node Webkit
+### Menampilkan Cerita Dengan Node Webkit
 
 NW.js yang sebelumnya dikenal sebagai **Node Webkit** memudahkan kita membuat konten yang berbasis Teknologi Web, termasuk
 kalau kita memerlukan fungsi-fungsi yang berkaitan dengan sebuah _server_ HTTP. Ini umumnya terkait dengan penggunaan fungsi
@@ -23,6 +23,7 @@ Dengan asumsi bahwa Anda sudah mengunduh [NW.js](https://nwjs.io/downloads/), mu
 }
 
 ```
+
 Simpan file tersebut sebagai 'package.json' dalam direktori yang sama dengan isi paket aplikasi NW.js yang sudah diekstraksi sebelumnya.
 Berikutnya, tulis sebuah file bernama 'index.html' yang kita cantumkan sebagai 'main' dalam package.json di atas, dengan isi sbb:
 
@@ -30,24 +31,32 @@ Berikutnya, tulis sebuah file bernama 'index.html' yang kita cantumkan sebagai '
 
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Memanah Burung Rajawali | Preview</title>
-        <link rel="stylesheet" href="/styles/w3.css">
-        <link rel="stylesheet" href="/styles/xcode.min.css">
-    </head>
-    <body>
-        <main class="w3-container">
-            <div class="w3-content" id="preview"></div>
-        </main>
-        <script src="/lib/marked_extra.js"></script>
-        <script src="/modules/highlight.min.js"></script>
-        <script src="/modules/all.js"></script>
-    </body>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memanah Burung Rajawali | Preview</title>
+    <link rel="stylesheet" href="/styles/w3.css">
+    <link rel="stylesheet" href="/styles/xcode.min.css">
+  </head>
+  <body>
+    <main class="w3-container">
+      <div class="w3-content" id="preview"></div>
+    </main>
+    <script src="/lib/marked_extra.js"></script>
+    <script src="/modules/highlight.min.js"></script>
+    <script src="/modules/all.js"></script>
+  </body>
 </html>
 
 ```
+
+Perhatikan bahwa kedua file tersebut sebetulnya sudah ada dalam paket di _repository_ saya. Ditulis di sini hanya
+untuk melengkapi penjelasan ini sendiri. Karena kita memakai 2 CSS dan juga 3 modul JavaScript dalam file HTML kita,
+maka sebaiknya Anda unduh ketiga file tersebut. Ketiganya bisa ditempatkan dalam direktori manapun, asalkan berada di 
+dalam direktori aplikasi NW.js itu sendiri, tetapi kalau Anda mengganti letaknya, maka juga harus menyesuaikan nama-nama
+yang berada di dalam 'index.html' di atas. Dari ketiga JavaScript di aas, hanya 'all.js' yang akan kita bahas, karena
+berisi fungsi-fungsi untuk menampilkan dokumen kita.
+
 
 
 
