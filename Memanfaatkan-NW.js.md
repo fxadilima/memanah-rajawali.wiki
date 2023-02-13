@@ -9,7 +9,7 @@ dan ditulis dalam format _markdown_.
 Tidak masalah kalau kita membacanya secara langsung dari dalam [GitHub](https://github.com/), tetapi isi dari paket ini _memang_
 dimaksudkan untuk bisa dipakai ulang dalam berbagai _platform_, dan tidak tergantung pada GitHub atau situs lain. Dan lebih jauh
 lagi, barangkali Anda akan merasa jauh lebih nyaman kalau mengaksesnya langsung dari dalam sebuah komputer yang sama sekali
-_offline_ — atau bahkan dari dalam ponsel Anda[^1].
+_offline_ — atau bahkan dari dalam ponsel Anda.
 
 Dengan asumsi bahwa Anda sudah mengunduh [NW.js](https://nwjs.io/downloads/), mula-mula tulis sebuah JSON berikut:
 
@@ -141,8 +141,12 @@ nw.Window.get().menu = bar;
 
 Kalau menjalankan ulang `nw.exe`, sekarang kita akan melihat sebuah menu dengan hanya 1 _item_, yaitu 'Pendahuluan'.
 
-
-
-[^1]: Akses melalui ponsel akan dibahas di lain tempat, yaitu dengan menulis program singkat untuk Android.
-
 ![step2](https://user-images.githubusercontent.com/107688563/218536831-ee3e25b3-7a0e-40f4-a8fb-0c03e47f244b.jpg)
+
+Nah, dengan demikian kita bisa merapikan susunan skrip tersebut ddengan memindahkan _lambda function_ untuk event `click()`
+itu menjadi sebuah `function` di luarnya, supaya kita bisa memakainya ulang dari mana pun. Juga sebaiknya nama dokumen yang
+hendak dimuat dijadikan sebagai parameter untuk `function` tersebut, dan bukan _hardcoded path_ seperti itu.
+
+Anda sebaiknya berlatih membuat beberapa **MenuItem** lain sesuai keperluan berdasarkan pengetahuan ini.
+
+Silakan mencoba :-)
