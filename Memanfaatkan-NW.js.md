@@ -130,7 +130,19 @@ menu.append(new nw.MenuItem({
   }
 }));
 
+bar.append(new nw.MenuItem({
+  label: 'Chapters',
+  submenu: menu
+}));
+
+nw.Window.get().menu = bar;
+
 ```
+
+Kalau menjalankan ulang `nw.exe`, sekarang kita akan melihat sebuah menu dengan hanya 1 _item_, yaitu 'Pendahuluan'.
+
+
 
 [^1]: Akses melalui ponsel akan dibahas di lain tempat, yaitu dengan menulis program singkat untuk Android.
 
+![step2](https://user-images.githubusercontent.com/107688563/218536831-ee3e25b3-7a0e-40f4-a8fb-0c03e47f244b.jpg)
