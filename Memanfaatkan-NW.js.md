@@ -99,7 +99,38 @@ tentu saja boleh dan tidak salah, tetapi karena ini pada dasarnya adalah sebuah 
 harus menjaga _kebersihan konten_. Terlalu banyak tombol-tombol rutin semacam 'Next', 'Previous', 'Home', dsb. akan
 membuat konten tersebut tidak enak dipandang.
 
- 
+Bagaimana kita membuat menu ini?
+
+Perhatikan cara membuat menu dalam 2 baris awal skrip berikut, lalu pindahkan kode awal yang kita
+tulis di atas, supaya menjadi seperti berikut.
+
+```javascript
+
+var bar = new nw.Menu({type:'menubar'});
+var menu = new nw.Menu();
+
+menu.append(new nw.MenuItem({
+  label: 'Pendahuluan',
+  click: function() {
+    fetch("/book/intro.md")
+    .then(x => x.text())
+    .then((y) => {
+      document.getElementById("preview").innerHTML = marked.parse(y, {
+        renderer: new marked.Renderer(),
+        gfm: true,
+        extra: true,
+        smartLists: true,
+        smartypants: false,
+        tables: true,
+        sanitize: false,
+        pedantic: false,
+        breaks: false
+      });
+    });
+  });
+}));
+
+```
 
 [^1]: Akses melalui ponsel akan dibahas di lain tempat, yaitu dengan menulis program singkat untuk Android.
 
