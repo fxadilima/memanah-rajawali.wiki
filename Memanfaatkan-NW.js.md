@@ -60,9 +60,9 @@ berisi fungsi-fungsi untuk menampilkan dokumen kita.
 #### Membuat Menu
 
 Hal paling pertama yang ada di benak kita tentulah bagaimana kita akan mengakses dokumen-dokumen berisi cerita tersebut
-(atau bisa jadi dukumen lain). Ini bisa secara langsung kita lakukan dari dalam 'all.js' pada saat skrip tersebut diakses
+(atau bisa jadi dokumen lain). Ini bisa secara langsung kita lakukan dari dalam 'all.js' pada saat skrip tersebut diakses
 oleh _browser_ (dalam hal ini adalah nw.exe) itu sendiri. Katakanlah, kita akan langsung menampilkan 'intro.md' yang juga 
-bagian dari novel kita. Saat ini anggaplah kita hanya punya sebuah 'all.js' kosong.
+adalah bagian dari novel kita. Saat ini anggaplah kita hanya punya sebuah 'all.js' kosong.
 
 Tulis teks berikut (atau lakukan _copy/paste_ seperlunya).
 
@@ -85,6 +85,12 @@ fetch("/book/intro.md")
 });
 
 ```
+
+Sekarang ketika Anda menjalankan program `nw.exe` itu, yang tampil adalah Prolog dari Novel kita.
+
+![step1](https://user-images.githubusercontent.com/107688563/218528717-b51a618a-aca5-43c5-92c3-27fafa6953e4.jpg)
+
+
 
 [^1]: Akses melalui ponsel akan dibahas di lain tempat, yaitu dengan menulis program singkat untuk Android.
 
