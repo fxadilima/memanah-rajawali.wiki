@@ -125,9 +125,9 @@ menu.append(new nw.MenuItem({
         sanitize: false,
         pedantic: false,
         breaks: false
-      });
-    });
-  });
+      })
+    })
+  }
 }));
 
 ```
