@@ -143,7 +143,7 @@ Kalau menjalankan ulang `nw.exe`, sekarang kita akan melihat sebuah menu dengan 
 
 ![step2](https://user-images.githubusercontent.com/107688563/218536831-ee3e25b3-7a0e-40f4-a8fb-0c03e47f244b.jpg)
 
-Nah, dengan demikian kita bisa merapikan susunan skrip tersebut ddengan memindahkan _lambda function_ untuk event `click()`
+Nah, dengan demikian kita bisa merapikan susunan skrip tersebut dengan memindahkan _lambda function_ untuk event `click()`
 itu menjadi sebuah `function` di luarnya, supaya kita bisa memakainya ulang dari mana pun. Juga sebaiknya nama dokumen yang
 hendak dimuat dijadikan sebagai parameter untuk `function` tersebut, dan bukan _hardcoded path_ seperti itu.
 
