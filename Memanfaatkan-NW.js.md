@@ -90,7 +90,16 @@ Sekarang ketika Anda menjalankan program `nw.exe` itu, yang tampil adalah Prolog
 
 ![step1](https://user-images.githubusercontent.com/107688563/218528717-b51a618a-aca5-43c5-92c3-27fafa6953e4.jpg)
 
+Lalu bagaimana mengakses bagian novel lainnya, atau sekedar melompat ke **Bab 1**? Anda lalu berpikir untuk segera
+membuat _tautan_ di dalam dokumen berisi novel tersebut, atau dari dalam `index.html` itu sendiri, yang berfungsi
+sebagai *anchor*, menu, atau elemen-elemen lain yang sesuai. Tetapi `NW.js` adalah aplikasi _native_, dan bukan
+halaman Web itu sendiri. Ini artinya adalah, pastilah ada sebuah mekanisme untuk membuat _menu_ yang menjadi bagian
+dari **Window** aplikasi itu sendiri, dan _bukan_ bagian dari dokumen kita. Menjadikannya menu dari dokumen kita
+tentu saja boleh dan tidak salah, tetapi karena ini pada dasarnya adalah sebuah _buku_, bagi saya sebisanya kita
+harus menjaga _kebersihan konten_. Terlalu banyak tombol-tombol rutin semacam 'Next', 'Previous', 'Home', dsb. akan
+membuat konten tersebut tidak enak dipandang.
 
+ 
 
 [^1]: Akses melalui ponsel akan dibahas di lain tempat, yaitu dengan menulis program singkat untuk Android.
 
