@@ -1,0 +1,55 @@
+# Menampilkan Cerita Dengan Node Webkit
+
+NW.js yang sebelumnya dikenal sebagai **Node Webkit** memudahkan kita membuat konten yang berbasis Teknologi Web, termasuk
+kalau kita memerlukan fungsi-fungsi yang berkaitan dengan sebuah _server_ HTTP. Ini umumnya terkait dengan penggunaan fungsi
+JavaScript tertentu, misalnya, <code>fetch()</code>, yang tidak akan jalan kalau halaman HTML ditampilkan dengan protokol 
+<code>file:</code>. Dan inilah faktor utama untuk konten dari **Memanah Burung Rajawali** ini, yang adalah sebuah novel panjang,
+dan ditulis dalam format _markdown_.
+
+Tidak masalah kalau kita membacanya secara langsung dari dalam [GitHub](https://github.com/), tetapi isi dari paket ini _memang_
+dimaksudkan untuk bisa dipakai ulang dalam berbagai _platform_, dan tidak tergantung pada GitHub atau situs lain. Dan lebih jauh
+lagi, barangkali Anda akan merasa jauh lebih nyaman kalau mengaksesnya langsung dari dalam sebuah komputer yang sama sekali
+_offline_ — atau bahkan dari dalam ponsel Anda[^1].
+
+Dengan asumsi bahwa Anda sudah mengunduh [NW.js](https://nwjs.io/downloads/), mula-mula tulis sebuah JSON berikut:
+
+```json
+
+{
+  "name": "memanah-burung-rajawali",
+  "main": "index.html",
+  "node-remote": "http://localhost:3000",
+  "scripts": { "start": "nw ." }
+}
+
+```
+Simpan file tersebut sebagai 'package.json' dalam direktori yang sama dengan isi paket aplikasi NW.js yang sudah diekstraksi sebelumnya.
+Berikutnya, tulis sebuah file bernama 'index.html' yang kita cantumkan sebagai 'main' dalam package.json di atas, dengan isi sbb:
+
+```html
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Memanah Burung Rajawali | Preview</title>
+        <link rel="stylesheet" href="/styles/w3.css">
+        <link rel="stylesheet" href="/styles/xcode.min.css">
+    </head>
+    <body>
+        <main class="w3-container">
+            <div class="w3-content" id="preview"></div>
+        </main>
+        <script src="/lib/marked_extra.js"></script>
+        <script src="/modules/highlight.min.js"></script>
+        <script src="/modules/all.js"></script>
+    </body>
+</html>
+
+```
+
+
+
+[^1]: Akses melalui ponsel akan dibahas di lain tempat, yaitu dengan menulis program singkat untuk Android.
+
