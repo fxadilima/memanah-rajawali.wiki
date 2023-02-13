@@ -54,11 +54,37 @@ Perhatikan bahwa kedua file tersebut sebetulnya sudah ada dalam paket di _reposi
 untuk melengkapi penjelasan ini sendiri. Karena kita memakai 2 CSS dan juga 3 modul JavaScript dalam file HTML kita,
 maka sebaiknya Anda unduh ketiga file tersebut. Ketiganya bisa ditempatkan dalam direktori manapun, asalkan berada di 
 dalam direktori aplikasi NW.js itu sendiri, tetapi kalau Anda mengganti letaknya, maka juga harus menyesuaikan nama-nama
-yang berada di dalam 'index.html' di atas. Dari ketiga JavaScript di aas, hanya 'all.js' yang akan kita bahas, karena
+yang berada di dalam 'index.html' di atas. Dari ketiga JavaScript di atas, hanya 'all.js' yang akan kita bahas, karena
 berisi fungsi-fungsi untuk menampilkan dokumen kita.
 
+#### Membuat Menu
 
+Hal paling pertama yang ada di benak kita tentulah bagaimana kita akan mengakses dokumen-dokumen berisi cerita tersebut
+(atau bisa jadi dukumen lain). Ini bisa secara langsung kita lakukan dari dalam 'all.js' pada saat skrip tersebut diakses
+oleh _browser_ (dalam hal ini adalah nw.exe) itu sendiri. Katakanlah, kita akan langsung menampilkan 'intro.md' yang juga 
+bagian dari novel kita. Saat ini anggaplah kita hanya punya sebuah 'all.js' kosong.
 
+Tulis teks berikut (atau lakukan _copy/paste_ seperlunya).
+
+```javascript
+
+fetch("/book/intro.md")
+.then(x => x.text())
+.then((y) => {
+  document.getElementById("preview").innerHTML = marked.parse(y, {
+    renderer: new marked.Renderer(),
+    gfm: true,
+    extra: true,
+    smartLists: true,
+    smartypants: false,
+    tables: true,
+    sanitize: false,
+    pedantic: false,
+    breaks: false
+  });
+});
+
+```
 
 [^1]: Akses melalui ponsel akan dibahas di lain tempat, yaitu dengan menulis program singkat untuk Android.
 
