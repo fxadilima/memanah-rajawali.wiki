@@ -148,5 +148,8 @@ itu menjadi sebuah `function` di luarnya, supaya kita bisa memakainya ulang dari
 hendak dimuat dijadikan sebagai parameter untuk `function` tersebut, dan bukan _hardcoded path_ seperti itu.
 
 Anda sebaiknya berlatih membuat beberapa **MenuItem** lain sesuai keperluan berdasarkan pengetahuan ini.
+Sebagai contoh, misalnya, untuk mebuat menu seperti gambar berikut:
+
+![EditingMenu](https://user-images.githubusercontent.com/107688563/218995426-46dfce4c-5ccf-4a46-b8fa-63bfbd7ed9c8.jpg)
 
 Silakan mencoba :-)
